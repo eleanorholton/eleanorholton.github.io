@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a computational cognitive neuroscientist interested in how people adapt their learning, memory and motivation to the environments they experience.
+I'm a computational cognitive neuroscientist studying how people adapt their learning, memory and motivation to the environments they experience.
 
 **I'm very excited to be joining the [Columbia Psychology department](https://psychology.columbia.edu/) as an Assistant Professor in summer 2027.** I'm recruiting PhD students, a lab manager and postdocs to start in Autumn 2027 (see [Join the lab]({{ site.baseurl }}/join/)).
 
