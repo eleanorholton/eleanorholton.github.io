@@ -9,7 +9,7 @@ redirect_from:
 
 I'm a computational cognitive neuroscientist studying how people adapt their learning, memory and motivation to the environments they experience.
 
-**I'm very excited to be joining the [Columbia Psychology department](https://psychology.columbia.edu/) as an Assistant Professor in summer 2027.** I'm recruiting PhD students, a lab manager and postdocs to start in Autumn 2027 (see [Join the lab](#join-the-lab)).
+**I'm very excited to be joining the [Columbia Psychology department](https://psychology.columbia.edu/) as an Assistant Professor in summer 2027.** I'm recruiting PhD students, a lab manager and postdocs to start in Autumn 2027 (see [Join my lab]({{ site.baseurl }}/join/)).
 
 ## Research
 
@@ -21,12 +21,6 @@ A central theme is how we balance inherent trade-offs in the way we learn, struc
 - **Memorisation vs. generalisation.** How do we balance memories that let us robustly retrieve details against knowledge structures that help us generalise to new situations? ([paper](https://www.nature.com/articles/s41562-025-02318-y))
 - **Individual differences and mental health.** Do different people strike different balances between these trade-offs? How does this reflect the environments they've been exposed to, or predict psychiatric symptoms?
 - **Real-world environments.** How do features of modern digital life, such as the structure and reward dynamics of online environments and social media, shape how people balance these trade-offs every day?
-
-## Join the lab
-
-I'll be taking PhD students to start in Autumn 2027 through the Columbia Psychology PhD program. **Applications are due December 2nd** (please see the [application page](https://psychology.columbia.edu/content/application) for details). Our work combines human behavioural experiments, computational modelling and neuroimaging (fMRI). In general, the lab is a good fit for people who have experience of working with behavioural data from people (e.g. designing and analysing tasks) and are familiar with modelling. Experience with neuroimaging is not a requirement.
-
-I'm also hiring a lab manager and postdocs. If you're interested in either role, please [get in touch](mailto:eleanor.holton@princeton.edu).
 
 ## Background
 
