@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Join my lab!"
+title: "Join the lab!"
 permalink: /join/
 author_profile: true
 ---
