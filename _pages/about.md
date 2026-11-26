@@ -13,7 +13,7 @@ I'm a computational cognitive neuroscientist studying how people adapt their lea
 
 ## Research
 
-I build models to understand how our environments shape the computations behind adaptive behaviour. I test their predictions with behavioural experiments, including naturalistic paradigms, and use neuroimaging to study the underlying neural mechanisms and representations.
+I build models to understand how our environments shape adaptive behaviour. I test their predictions with behavioural experiments, including naturalistic paradigms, and use neuroimaging to study the underlying neural mechanisms and representations.
 
 A central theme is how we balance inherent trade-offs in the way we learn, structure memories and pursue goals:
 
