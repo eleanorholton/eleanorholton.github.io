@@ -20,7 +20,7 @@ A central theme is how we balance inherent trade-offs in the way we learn, struc
 - **Persistence vs. flexibility.** How do we balance immersion in a current task against staying open to other information in the environment? ([review](https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613(25)00278-5), [paper](https://www.nature.com/articles/s41562-024-01844-5))
 - **Memorisation vs. generalisation.** How do we balance memories that let us robustly retrieve details against knowledge structures that help us generalise to new situations? ([paper](https://www.nature.com/articles/s41562-025-02318-y))
 - **Individual differences and mental health.** Do different people strike different balances between these trade-offs? How does this reflect the environments they've been exposed to, or predict mental health symptoms?
-- **Real-world environments.** How do features of modern digital life, such as the structure and reward dynamics of online environments and social media, shape how people balance these trade-offs every day?
+- **Online environments.** How do features of modern digital life, such as the structure and reward dynamics of online environments and social media, shape how people balance these trade-offs every day?
 
 ## Background
 
